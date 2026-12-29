@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ruff_cache/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+MUJOCO_LOG.TXT
+/ablation.json
+/five_demos.mp4
+/repeat*.json

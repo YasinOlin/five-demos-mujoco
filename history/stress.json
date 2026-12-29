@@ -1,0 +1,7670 @@
+{
+  "info": {
+    "policy_bytes": 4262,
+    "policy_sha256": "ded886fe7c621e51a5684bf02157c0b7627bef93092844c58ffc7bfd6bff30ff",
+    "script_sha256": "08dcc06117cf9ba00d8d5708ec909c25e2d168f3b082ff1f59fe77d8ab5b4112",
+    "mujoco": "4.2.0",
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "platform": "Linux",
+    "split": "stress",
+    "seed": 20261229,
+    "per_task": 100,
+    "sensor": "noisy_pose",
+    "noise": 3
+  },
+  "passed": {
+    "jepa": 100,
+    "cube": 89,
+    "marker": 100,
+    "pods": 96,
+    "disturb": 99
+  },
+  "episodes": [
+    {
+      "task": "jepa",
+      "seed": 2730608541,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.75799,
+        "yaw_deg": 1.10052,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.612,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2730608541,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.74161,
+        "base_deg": 0.67437,
+        "base_mm": 1.29104,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.52,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2730608541,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.50946,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.304,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2730608541,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.21954,
+        "L_depth_error_mm": 0.00139,
+        "L_tilt_deg": 0.00763,
+        "R_tip_mm": 1.3303,
+        "R_depth_error_mm": 0.00079,
+        "R_tilt_deg": 0.00482,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.888,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2730608541,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.33615,
+        "yaw_deg": 1.12408,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          21.3,
+          27.28
+        ]
+      },
+      "sim_s": 15.176,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2710864061,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.7944,
+        "yaw_deg": 1.3441,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.764,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2710864061,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.76313,
+        "base_deg": 1.44551,
+        "base_mm": 0.8713,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.796,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2710864061,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.09026,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.288,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2710864061,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.17581,
+        "L_depth_error_mm": 0.00078,
+        "L_tilt_deg": 0.00518,
+        "R_tip_mm": 0.52428,
+        "R_depth_error_mm": 0.00286,
+        "R_tilt_deg": 0.05487,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.896,
+      "moves": 29
+    },
+    {
+      "task": "disturb",
+      "seed": 2710864061,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 3.04438,
+        "yaw_deg": 1.68917,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          36.4,
+          37.76
+        ]
+      },
+      "sim_s": 16.996,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2859516006,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.56208,
+        "yaw_deg": 1.29038,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 16.616,
+      "moves": 41
+    },
+    {
+      "task": "cube",
+      "seed": 2859516006,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.35072,
+        "base_deg": 0.49307,
+        "base_mm": 1.38262,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.536,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2859516006,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.9004,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.284,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2859516006,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 0.48367,
+        "L_depth_error_mm": 0.00142,
+        "L_tilt_deg": 0.05526,
+        "R_tip_mm": 2.32811,
+        "R_depth_error_mm": 0.00126,
+        "R_tilt_deg": 0.00654,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.192,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2859516006,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 0.96084,
+        "yaw_deg": 1.92053,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          24.86,
+          21.99
+        ]
+      },
+      "sim_s": 20.592,
+      "moves": 58
+    },
+    {
+      "task": "jepa",
+      "seed": 2242281075,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.88679,
+        "yaw_deg": 0.68395,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.052,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2242281075,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.14272,
+        "base_deg": 0.89942,
+        "base_mm": 1.64247,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.72,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2242281075,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.42329,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.444,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2242281075,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.41327,
+        "L_depth_error_mm": 0.00066,
+        "L_tilt_deg": 0.00071,
+        "R_tip_mm": 3.0604,
+        "R_depth_error_mm": 0.09525,
+        "R_tilt_deg": 1.22361,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.576,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2242281075,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.54999,
+        "yaw_deg": 1.30903,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          40.79,
+          42.41
+        ]
+      },
+      "sim_s": 19.024,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2385185061,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.14575,
+        "yaw_deg": 1.43521,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.6,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2385185061,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.38936,
+        "base_deg": 0.04538,
+        "base_mm": 1.10791,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.708,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2385185061,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.31801,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.564,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2385185061,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.59937,
+        "L_depth_error_mm": 0.0007,
+        "L_tilt_deg": 0.00158,
+        "R_tip_mm": 1.5316,
+        "R_depth_error_mm": 0.00074,
+        "R_tilt_deg": 0.00062,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.016,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2385185061,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.31054,
+        "yaw_deg": 0.68921,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          39.8,
+          39.96
+        ]
+      },
+      "sim_s": 16.664,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2200525011,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.48517,
+        "yaw_deg": 0.64324,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.224,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2200525011,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.00289,
+        "base_deg": 0.53877,
+        "base_mm": 1.7692,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.656,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2200525011,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.8139,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.58,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2200525011,
+      "ok": false,
+      "fail": [
+        "earbud not seated: L",
+        "R_tip_mm",
+        "R_depth_error_mm",
+        "R_tilt_deg",
+        "missing lift",
+        "lid_deg"
+      ],
+      "metrics": {
+        "L_tip_mm": 2.99305,
+        "L_depth_error_mm": 0.00089,
+        "L_tilt_deg": 0.00279,
+        "R_tip_mm": 144.3321,
+        "R_depth_error_mm": 2.99148,
+        "R_tilt_deg": 89.98871,
+        "lid_deg": 101.46278
+      },
+      "sim_s": 4.324,
+      "moves": 10
+    },
+    {
+      "task": "disturb",
+      "seed": 2200525011,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 3.45177,
+        "yaw_deg": 1.0381,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          20.69,
+          25.12
+        ]
+      },
+      "sim_s": 18.144,
+      "moves": 43
+    },
+    {
+      "task": "jepa",
+      "seed": 2709555723,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.81347,
+        "yaw_deg": 0.60318,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 16.732,
+      "moves": 41
+    },
+    {
+      "task": "cube",
+      "seed": 2709555723,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 2.64097,
+        "base_deg": 0.67956,
+        "base_mm": 1.44721,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.812,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2709555723,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.7441,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.604,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2709555723,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.24512,
+        "L_depth_error_mm": 0.00068,
+        "L_tilt_deg": 0.00101,
+        "R_tip_mm": 2.97499,
+        "R_depth_error_mm": 0.08801,
+        "R_tilt_deg": 1.14624,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.072,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2709555723,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.76111,
+        "yaw_deg": 0.67088,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          34.2,
+          39.6
+        ]
+      },
+      "sim_s": 17.888,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2508316168,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.03089,
+        "yaw_deg": 1.3044,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.004,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2508316168,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.15627,
+        "base_deg": 0.17321,
+        "base_mm": 0.78869,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.608,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2508316168,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.81457,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.64,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2508316168,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.87833,
+        "L_depth_error_mm": 0.00072,
+        "L_tilt_deg": 0.00053,
+        "R_tip_mm": 1.45657,
+        "R_depth_error_mm": 0.00072,
+        "R_tilt_deg": 0.00063,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.7,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2508316168,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.9275,
+        "yaw_deg": 0.79476,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          20.45,
+          20.57
+        ]
+      },
+      "sim_s": 17.12,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2203506744,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.15791,
+        "yaw_deg": 1.57522,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 16.592,
+      "moves": 41
+    },
+    {
+      "task": "cube",
+      "seed": 2203506744,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.4069,
+        "base_deg": 0.08956,
+        "base_mm": 1.09405,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.688,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2203506744,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.20319,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.7,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2203506744,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.88397,
+        "L_depth_error_mm": 0.00144,
+        "L_tilt_deg": 0.00898,
+        "R_tip_mm": 2.59624,
+        "R_depth_error_mm": 0.00125,
+        "R_tilt_deg": 0.02749,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.768,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2203506744,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.67118,
+        "yaw_deg": 0.98718,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          24.95,
+          25.5
+        ]
+      },
+      "sim_s": 15.432,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2730615933,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.22475,
+        "yaw_deg": 0.57178,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 21.744,
+      "moves": 73
+    },
+    {
+      "task": "cube",
+      "seed": 2730615933,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.92484,
+        "base_deg": 0.25059,
+        "base_mm": 2.17341,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.752,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2730615933,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.79682,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.576,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2730615933,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.73993,
+        "L_depth_error_mm": 0.00068,
+        "L_tilt_deg": 0.00121,
+        "R_tip_mm": 0.59694,
+        "R_depth_error_mm": 0.00052,
+        "R_tilt_deg": 0.00031,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.98,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2730615933,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.38822,
+        "yaw_deg": 1.24389,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          23.07,
+          31.74
+        ]
+      },
+      "sim_s": 16.856,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2682708602,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.91463,
+        "yaw_deg": 1.02522,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.632,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2682708602,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.42997,
+        "base_deg": 0.81166,
+        "base_mm": 3.39417,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.796,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2682708602,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.72454,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.672,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2682708602,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.14215,
+        "L_depth_error_mm": 0.00068,
+        "L_tilt_deg": 0.00103,
+        "R_tip_mm": 1.82086,
+        "R_depth_error_mm": 0.00143,
+        "R_tilt_deg": 0.00885,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.948,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2682708602,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.2964,
+        "yaw_deg": 0.78835,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          30.36,
+          30.2
+        ]
+      },
+      "sim_s": 28.356,
+      "moves": 90
+    },
+    {
+      "task": "jepa",
+      "seed": 2606434215,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.78562,
+        "yaw_deg": 1.16004,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.628,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2606434215,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.63541,
+        "base_deg": 0.18425,
+        "base_mm": 1.45048,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.812,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2606434215,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.83828,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.34,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2606434215,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 3.27131,
+        "L_depth_error_mm": 0.00137,
+        "L_tilt_deg": 0.00798,
+        "R_tip_mm": 2.01144,
+        "R_depth_error_mm": 0.00073,
+        "R_tilt_deg": 0.00316,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.628,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2606434215,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.84066,
+        "yaw_deg": 1.60467,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          40.29,
+          40.18
+        ]
+      },
+      "sim_s": 15.048,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2130964196,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 0.74552,
+        "yaw_deg": 0.8595,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 21.74,
+      "moves": 73
+    },
+    {
+      "task": "cube",
+      "seed": 2130964196,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.27432,
+        "base_deg": 0.09823,
+        "base_mm": 1.69138,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.68,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2130964196,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.47656,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.448,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2130964196,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.64749,
+        "L_depth_error_mm": 0.00073,
+        "L_tilt_deg": 0.0006,
+        "R_tip_mm": 2.03951,
+        "R_depth_error_mm": 0.00066,
+        "R_tilt_deg": 0.00049,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.104,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2130964196,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.45845,
+        "yaw_deg": 1.08693,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          29.1,
+          48.92
+        ]
+      },
+      "sim_s": 18.136,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2761579400,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.19923,
+        "yaw_deg": 0.88847,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 16.456,
+      "moves": 41
+    },
+    {
+      "task": "cube",
+      "seed": 2761579400,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.11502,
+        "base_deg": 0.95093,
+        "base_mm": 1.42856,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.548,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2761579400,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.17719,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.608,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2761579400,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.45804,
+        "L_depth_error_mm": 0.00139,
+        "L_tilt_deg": 0.00838,
+        "R_tip_mm": 1.37099,
+        "R_depth_error_mm": 0.00066,
+        "R_tilt_deg": 0.00048,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.512,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2761579400,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.70074,
+        "yaw_deg": 1.58057,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          27.21,
+          24.23
+        ]
+      },
+      "sim_s": 17.556,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2032861254,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.01176,
+        "yaw_deg": 0.77489,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 15.028,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2032861254,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.03812,
+        "base_deg": 0.4304,
+        "base_mm": 1.11883,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.596,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2032861254,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.05314,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.62,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2032861254,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 0.45284,
+        "L_depth_error_mm": 0.00316,
+        "L_tilt_deg": 0.049,
+        "R_tip_mm": 1.38386,
+        "R_depth_error_mm": 0.00078,
+        "R_tilt_deg": 0.0052,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.752,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2032861254,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.66457,
+        "yaw_deg": 0.40977,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          30.66,
+          25.17
+        ]
+      },
+      "sim_s": 16.892,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2562779097,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.52133,
+        "yaw_deg": 1.07355,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.344,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2562779097,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.53029,
+        "base_deg": 0.72773,
+        "base_mm": 1.08432,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.692,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2562779097,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.36432,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.72,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2562779097,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.74329,
+        "L_depth_error_mm": 0.00078,
+        "L_tilt_deg": 0.00517,
+        "R_tip_mm": 2.07086,
+        "R_depth_error_mm": 0.0007,
+        "R_tilt_deg": 0.00052,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.072,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2562779097,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.01056,
+        "yaw_deg": 0.86397,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          29.25,
+          46.24
+        ]
+      },
+      "sim_s": 15.236,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2527696026,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.6976,
+        "yaw_deg": 1.02711,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 15.544,
+      "moves": 41
+    },
+    {
+      "task": "cube",
+      "seed": 2527696026,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 2.06292,
+        "base_deg": 0.69156,
+        "base_mm": 1.00668,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.66,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2527696026,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 2.13355,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.728,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2527696026,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.77714,
+        "L_depth_error_mm": 0.00067,
+        "L_tilt_deg": 0.00093,
+        "R_tip_mm": 1.4894,
+        "R_depth_error_mm": 0.0009,
+        "R_tilt_deg": 0.00526,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.764,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2527696026,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.56782,
+        "yaw_deg": 0.94704,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          21.61,
+          20.15
+        ]
+      },
+      "sim_s": 20.648,
+      "moves": 58
+    },
+    {
+      "task": "jepa",
+      "seed": 2191170067,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.47431,
+        "yaw_deg": 0.71967,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.756,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2191170067,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.96404,
+        "base_deg": 1.49718,
+        "base_mm": 1.93368,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.644,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2191170067,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 2.01564,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.472,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2191170067,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 0.70411,
+        "L_depth_error_mm": 0.00052,
+        "L_tilt_deg": 0.00031,
+        "R_tip_mm": 1.88932,
+        "R_depth_error_mm": 0.00066,
+        "R_tilt_deg": 0.00045,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.696,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2191170067,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.37472,
+        "yaw_deg": 1.64057,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          27.35,
+          25.75
+        ]
+      },
+      "sim_s": 14.404,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2615744078,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.38094,
+        "yaw_deg": 0.71181,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 17.692,
+      "moves": 49
+    },
+    {
+      "task": "cube",
+      "seed": 2615744078,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.77502,
+        "base_deg": 0.32502,
+        "base_mm": 0.87867,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.708,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2615744078,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 2.00836,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.42,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2615744078,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.34657,
+        "L_depth_error_mm": 0.00068,
+        "L_tilt_deg": 0.00052,
+        "R_tip_mm": 1.86604,
+        "R_depth_error_mm": 0.00146,
+        "R_tilt_deg": 0.01169,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.076,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2615744078,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.50441,
+        "yaw_deg": 0.65176,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          27.71,
+          25.95
+        ]
+      },
+      "sim_s": 15.868,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2057804539,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.02499,
+        "yaw_deg": 0.80069,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 19.496,
+      "moves": 49
+    },
+    {
+      "task": "cube",
+      "seed": 2057804539,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 2.01404,
+        "base_deg": 0.22428,
+        "base_mm": 1.14122,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.788,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2057804539,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.66156,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.812,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2057804539,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.82404,
+        "L_depth_error_mm": 0.00077,
+        "L_tilt_deg": 0.00513,
+        "R_tip_mm": 1.8328,
+        "R_depth_error_mm": 0.00139,
+        "R_tilt_deg": 0.00738,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.788,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2057804539,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.88337,
+        "yaw_deg": 0.6519,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          34.49,
+          39.3
+        ]
+      },
+      "sim_s": 19.148,
+      "moves": 45
+    },
+    {
+      "task": "jepa",
+      "seed": 2724666069,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 3.314,
+        "yaw_deg": 0.79256,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.332,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2724666069,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.65574,
+        "base_deg": 0.02691,
+        "base_mm": 1.21739,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.648,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2724666069,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.0402,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.5,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2724666069,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.41625,
+        "L_depth_error_mm": 0.0007,
+        "L_tilt_deg": 0.00214,
+        "R_tip_mm": 0.73272,
+        "R_depth_error_mm": 0.003,
+        "R_tilt_deg": 0.06916,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.64,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2724666069,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.30579,
+        "yaw_deg": 1.13542,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          20.66,
+          25.99
+        ]
+      },
+      "sim_s": 21.012,
+      "moves": 66
+    },
+    {
+      "task": "jepa",
+      "seed": 2081726803,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.67493,
+        "yaw_deg": 1.1863,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.036,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2081726803,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.46895,
+        "base_deg": 0.34362,
+        "base_mm": 2.03357,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.512,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2081726803,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.33837,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.264,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2081726803,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.36774,
+        "L_depth_error_mm": 0.00068,
+        "L_tilt_deg": 0.00102,
+        "R_tip_mm": 1.32803,
+        "R_depth_error_mm": 0.00068,
+        "R_tilt_deg": 0.00102,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.364,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2081726803,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.33962,
+        "yaw_deg": 1.11671,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          36.02,
+          41.76
+        ]
+      },
+      "sim_s": 21.792,
+      "moves": 66
+    },
+    {
+      "task": "jepa",
+      "seed": 2656470741,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.75713,
+        "yaw_deg": 1.74924,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 16.024,
+      "moves": 41
+    },
+    {
+      "task": "cube",
+      "seed": 2656470741,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.58331,
+        "base_deg": 0.35058,
+        "base_mm": 1.08167,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.76,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2656470741,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.21196,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.292,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2656470741,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.18579,
+        "L_depth_error_mm": 0.00065,
+        "L_tilt_deg": 0.00044,
+        "R_tip_mm": 0.34528,
+        "R_depth_error_mm": 0.00052,
+        "R_tilt_deg": 0.00024,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.208,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2656470741,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.57785,
+        "yaw_deg": 0.86607,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          37.97,
+          37.75
+        ]
+      },
+      "sim_s": 20.028,
+      "moves": 58
+    },
+    {
+      "task": "jepa",
+      "seed": 2396885855,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.13746,
+        "yaw_deg": 0.84841,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.992,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2396885855,
+      "ok": false,
+      "fail": [
+        "turn_error_deg"
+      ],
+      "metrics": {
+        "turn_error_deg": 4.96083,
+        "base_deg": 0.09768,
+        "base_mm": 1.49013,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.688,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2396885855,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.6626,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.42,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2396885855,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.20739,
+        "L_depth_error_mm": 0.00121,
+        "L_tilt_deg": 0.00258,
+        "R_tip_mm": 1.83549,
+        "R_depth_error_mm": 0.00073,
+        "R_tilt_deg": 0.00099,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.92,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2396885855,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.81319,
+        "yaw_deg": 1.40018,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          40.73,
+          48.3
+        ]
+      },
+      "sim_s": 18.376,
+      "moves": 51
+    },
+    {
+      "task": "jepa",
+      "seed": 2849080419,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.22253,
+        "yaw_deg": 1.05395,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 12.856,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2849080419,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 2.17926,
+        "base_deg": 1.19946,
+        "base_mm": 1.51006,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.656,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2849080419,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.53284,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.328,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2849080419,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.73229,
+        "L_depth_error_mm": 0.00066,
+        "L_tilt_deg": 0.00049,
+        "R_tip_mm": 1.79007,
+        "R_depth_error_mm": 0.00066,
+        "R_tilt_deg": 0.00048,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.632,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2849080419,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.49003,
+        "yaw_deg": 1.52885,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          38.88,
+          28.01
+        ]
+      },
+      "sim_s": 15.032,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2763604814,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.23259,
+        "yaw_deg": 1.021,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.34,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2763604814,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.15934,
+        "base_deg": 0.34763,
+        "base_mm": 1.50841,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.552,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2763604814,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.84139,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.3,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2763604814,
+      "ok": false,
+      "fail": [
+        "earbud not seated: R",
+        "lid_deg"
+      ],
+      "metrics": {
+        "L_tip_mm": 1.30596,
+        "L_depth_error_mm": 0.00067,
+        "L_tilt_deg": 0.00108,
+        "R_tip_mm": 2.05915,
+        "R_depth_error_mm": 0.00099,
+        "R_tilt_deg": 0.00601,
+        "lid_deg": 101.46278
+      },
+      "sim_s": 7.792,
+      "moves": 20
+    },
+    {
+      "task": "disturb",
+      "seed": 2763604814,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.89673,
+        "yaw_deg": 1.51463,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          25.16,
+          37.42
+        ]
+      },
+      "sim_s": 14.724,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2494945522,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.59815,
+        "yaw_deg": 1.31352,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 15.244,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2494945522,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.37983,
+        "base_deg": 0.54282,
+        "base_mm": 0.48228,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.688,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2494945522,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 2.06813,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.428,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2494945522,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.34514,
+        "L_depth_error_mm": 0.00066,
+        "L_tilt_deg": 0.00052,
+        "R_tip_mm": 2.03851,
+        "R_depth_error_mm": 0.00135,
+        "R_tilt_deg": 0.00631,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.864,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2494945522,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.79204,
+        "yaw_deg": 1.62907,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          34.99,
+          33.27
+        ]
+      },
+      "sim_s": 14.7,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2724295342,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.82934,
+        "yaw_deg": 1.32301,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.32,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2724295342,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 2.57922,
+        "base_deg": 0.0435,
+        "base_mm": 0.62157,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.54,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2724295342,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.89456,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.768,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2724295342,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.94463,
+        "L_depth_error_mm": 0.00066,
+        "L_tilt_deg": 0.00092,
+        "R_tip_mm": 2.79936,
+        "R_depth_error_mm": 0.0012,
+        "R_tilt_deg": 0.00219,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.144,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2724295342,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.7386,
+        "yaw_deg": 0.90008,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          32.39,
+          34.28
+        ]
+      },
+      "sim_s": 19.268,
+      "moves": 58
+    },
+    {
+      "task": "jepa",
+      "seed": 2193827469,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.76118,
+        "yaw_deg": 0.56215,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 19.652,
+      "moves": 44
+    },
+    {
+      "task": "cube",
+      "seed": 2193827469,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.19281,
+        "base_deg": 0.31333,
+        "base_mm": 0.23829,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.812,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2193827469,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.42962,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.22,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2193827469,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.40605,
+        "L_depth_error_mm": 0.00071,
+        "L_tilt_deg": 0.00101,
+        "R_tip_mm": 1.68115,
+        "R_depth_error_mm": 0.00066,
+        "R_tilt_deg": 0.00069,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.152,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2193827469,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.86646,
+        "yaw_deg": 1.70318,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          33.29,
+          44.48
+        ]
+      },
+      "sim_s": 17.38,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2722690745,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.69732,
+        "yaw_deg": 1.56386,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 15.968,
+      "moves": 41
+    },
+    {
+      "task": "cube",
+      "seed": 2722690745,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.22737,
+        "base_deg": 0.0406,
+        "base_mm": 1.1595,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.58,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2722690745,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.52132,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.12,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2722690745,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.73808,
+        "L_depth_error_mm": 0.00146,
+        "L_tilt_deg": 0.01204,
+        "R_tip_mm": 0.43429,
+        "R_depth_error_mm": 0.00052,
+        "R_tilt_deg": 0.00026,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.716,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2722690745,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.86932,
+        "yaw_deg": 0.93194,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          36.02,
+          29.36
+        ]
+      },
+      "sim_s": 15.844,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2405290339,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.01643,
+        "yaw_deg": 0.9952,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.676,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2405290339,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 2.33449,
+        "base_deg": 1.29625,
+        "base_mm": 1.1026,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.8,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2405290339,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.11649,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.296,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2405290339,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.41576,
+        "L_depth_error_mm": 0.00067,
+        "L_tilt_deg": 0.00089,
+        "R_tip_mm": 3.39485,
+        "R_depth_error_mm": 0.00135,
+        "R_tilt_deg": 0.00738,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.108,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2405290339,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.89454,
+        "yaw_deg": 1.2848,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          18.79,
+          24.48
+        ]
+      },
+      "sim_s": 17.488,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2858318607,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.19404,
+        "yaw_deg": 0.60342,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 15.908,
+      "moves": 41
+    },
+    {
+      "task": "cube",
+      "seed": 2858318607,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.99121,
+        "base_deg": 0.06363,
+        "base_mm": 0.39666,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.616,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2858318607,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.72832,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.68,
+      "moves": 12
+    },
+    {
+      "task": "pods",
+      "seed": 2858318607,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.19141,
+        "L_depth_error_mm": 0.00078,
+        "L_tilt_deg": 0.00512,
+        "R_tip_mm": 2.54246,
+        "R_depth_error_mm": 0.00069,
+        "R_tilt_deg": 0.00071,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.14,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2858318607,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.35038,
+        "yaw_deg": 0.74937,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          39.08,
+          31.37
+        ]
+      },
+      "sim_s": 16.432,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2453637729,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.1998,
+        "yaw_deg": 0.99091,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 16.676,
+      "moves": 41
+    },
+    {
+      "task": "cube",
+      "seed": 2453637729,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.67738,
+        "base_deg": 1.14652,
+        "base_mm": 0.97379,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.528,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2453637729,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.0964,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.348,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2453637729,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.71719,
+        "L_depth_error_mm": 0.00066,
+        "L_tilt_deg": 0.00069,
+        "R_tip_mm": 1.8011,
+        "R_depth_error_mm": 0.00066,
+        "R_tilt_deg": 0.00055,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.836,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2453637729,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.46773,
+        "yaw_deg": 1.17918,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          37.5,
+          40.49
+        ]
+      },
+      "sim_s": 16.596,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2304676287,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.91582,
+        "yaw_deg": 1.45837,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 16.432,
+      "moves": 41
+    },
+    {
+      "task": "cube",
+      "seed": 2304676287,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.17821,
+        "base_deg": 1.42572,
+        "base_mm": 1.56854,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.512,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2304676287,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.13478,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.412,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2304676287,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 0.32116,
+        "L_depth_error_mm": 0.00052,
+        "L_tilt_deg": 0.00022,
+        "R_tip_mm": 1.48903,
+        "R_depth_error_mm": 0.00134,
+        "R_tilt_deg": 0.00585,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.904,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2304676287,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.93339,
+        "yaw_deg": 1.23107,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          27.06,
+          29.46
+        ]
+      },
+      "sim_s": 17.416,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2578477753,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.38975,
+        "yaw_deg": 0.13312,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.708,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2578477753,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 2.89128,
+        "base_deg": 0.95852,
+        "base_mm": 1.20337,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.556,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2578477753,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.97611,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.628,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2578477753,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 0.09138,
+        "L_depth_error_mm": 0.00052,
+        "L_tilt_deg": 0.00015,
+        "R_tip_mm": 1.80166,
+        "R_depth_error_mm": 0.00073,
+        "R_tilt_deg": 0.00057,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.052,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2578477753,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.43768,
+        "yaw_deg": 0.66992,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          28.92,
+          33.59
+        ]
+      },
+      "sim_s": 16.176,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2610343908,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.28517,
+        "yaw_deg": 0.7326,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.132,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2610343908,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.06756,
+        "base_deg": 0.15917,
+        "base_mm": 0.96777,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.684,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2610343908,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.95155,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.4,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2610343908,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 0.63904,
+        "L_depth_error_mm": 0.00052,
+        "L_tilt_deg": 0.00023,
+        "R_tip_mm": 3.29231,
+        "R_depth_error_mm": 0.00128,
+        "R_tilt_deg": 0.00497,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.596,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2610343908,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.83547,
+        "yaw_deg": 0.64221,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          24.67,
+          21.31
+        ]
+      },
+      "sim_s": 18.248,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2095549388,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.19808,
+        "yaw_deg": 1.14535,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.196,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2095549388,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.35549,
+        "base_deg": 0.19537,
+        "base_mm": 2.74217,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.612,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2095549388,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.30798,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.78,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2095549388,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.96105,
+        "L_depth_error_mm": 0.00141,
+        "L_tilt_deg": 0.00823,
+        "R_tip_mm": 1.49328,
+        "R_depth_error_mm": 0.00074,
+        "R_tilt_deg": 0.00356,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.128,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2095549388,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.43998,
+        "yaw_deg": 0.58736,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          36.41,
+          29.82
+        ]
+      },
+      "sim_s": 16.336,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2687993172,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.53026,
+        "yaw_deg": 0.87328,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.044,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2687993172,
+      "ok": false,
+      "fail": [
+        "turn_error_deg"
+      ],
+      "metrics": {
+        "turn_error_deg": 3.39545,
+        "base_deg": 1.6163,
+        "base_mm": 2.18689,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.588,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2687993172,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 2.04699,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.4,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2687993172,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 0.44053,
+        "L_depth_error_mm": 0.00963,
+        "L_tilt_deg": 0.06894,
+        "R_tip_mm": 1.3597,
+        "R_depth_error_mm": 0.0007,
+        "R_tilt_deg": 0.00055,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.42,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2687993172,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.27564,
+        "yaw_deg": 1.7914,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          22.08,
+          27.52
+        ]
+      },
+      "sim_s": 14.82,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2080213436,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.26097,
+        "yaw_deg": 0.93974,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.708,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2080213436,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 2.59106,
+        "base_deg": 0.58892,
+        "base_mm": 0.30594,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.824,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2080213436,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.81185,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.468,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2080213436,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 3.19726,
+        "L_depth_error_mm": 0.00132,
+        "L_tilt_deg": 0.00597,
+        "R_tip_mm": 2.88795,
+        "R_depth_error_mm": 0.00163,
+        "R_tilt_deg": 0.00841,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.804,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2080213436,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.00616,
+        "yaw_deg": 0.87053,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          26.83,
+          27.03
+        ]
+      },
+      "sim_s": 16.02,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2374159673,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.54912,
+        "yaw_deg": 0.51553,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 18.124,
+      "moves": 49
+    },
+    {
+      "task": "cube",
+      "seed": 2374159673,
+      "ok": false,
+      "fail": [
+        "turn_error_deg"
+      ],
+      "metrics": {
+        "turn_error_deg": 3.31751,
+        "base_deg": 0.7225,
+        "base_mm": 2.6693,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.56,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2374159673,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.47246,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.788,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2374159673,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.97306,
+        "L_depth_error_mm": 0.00142,
+        "L_tilt_deg": 0.01322,
+        "R_tip_mm": 1.04943,
+        "R_depth_error_mm": 0.00052,
+        "R_tilt_deg": 0.00036,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.076,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2374159673,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.1284,
+        "yaw_deg": 0.83619,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          22.53,
+          23.1
+        ]
+      },
+      "sim_s": 17.304,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2652468007,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.1217,
+        "yaw_deg": 1.07105,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 16.208,
+      "moves": 41
+    },
+    {
+      "task": "cube",
+      "seed": 2652468007,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.19806,
+        "base_deg": 1.24303,
+        "base_mm": 0.60601,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.584,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2652468007,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 2.16219,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.472,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2652468007,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.92465,
+        "L_depth_error_mm": 0.00136,
+        "L_tilt_deg": 0.00688,
+        "R_tip_mm": 1.52982,
+        "R_depth_error_mm": 0.00066,
+        "R_tilt_deg": 0.00053,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.56,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2652468007,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.85824,
+        "yaw_deg": 0.88866,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          34.28,
+          38.69
+        ]
+      },
+      "sim_s": 19.308,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2483446293,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.67183,
+        "yaw_deg": 0.64827,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.712,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2483446293,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.795,
+        "base_deg": 0.71793,
+        "base_mm": 2.48439,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.776,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2483446293,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.00357,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.24,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2483446293,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.8631,
+        "L_depth_error_mm": 0.00145,
+        "L_tilt_deg": 0.01163,
+        "R_tip_mm": 3.21824,
+        "R_depth_error_mm": 0.00145,
+        "R_tilt_deg": 0.0109,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.528,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2483446293,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.20069,
+        "yaw_deg": 1.26137,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          21.99,
+          29.97
+        ]
+      },
+      "sim_s": 16.628,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2421538609,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.82027,
+        "yaw_deg": 0.75182,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.388,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2421538609,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.43781,
+        "base_deg": 1.3382,
+        "base_mm": 0.53383,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.652,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2421538609,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.06643,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.416,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2421538609,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 0.2731,
+        "L_depth_error_mm": 0.00052,
+        "L_tilt_deg": 0.00024,
+        "R_tip_mm": 1.09938,
+        "R_depth_error_mm": 0.00066,
+        "R_tilt_deg": 0.00051,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 11.512,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2421538609,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.49024,
+        "yaw_deg": 1.46536,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          39.63,
+          39.5
+        ]
+      },
+      "sim_s": 24.704,
+      "moves": 74
+    },
+    {
+      "task": "jepa",
+      "seed": 2559764593,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.11071,
+        "yaw_deg": 1.51543,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 12.828,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2559764593,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.09239,
+        "base_deg": 0.70117,
+        "base_mm": 0.57474,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.556,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2559764593,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.61501,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.528,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2559764593,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.37983,
+        "L_depth_error_mm": 0.00137,
+        "L_tilt_deg": 0.00679,
+        "R_tip_mm": 1.62858,
+        "R_depth_error_mm": 0.00068,
+        "R_tilt_deg": 0.00232,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.924,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2559764593,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.12831,
+        "yaw_deg": 0.75071,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          29.89,
+          32.36
+        ]
+      },
+      "sim_s": 15.624,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2475798762,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.03642,
+        "yaw_deg": 0.42523,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.132,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2475798762,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.06333,
+        "base_deg": 0.69522,
+        "base_mm": 2.44838,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.6,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2475798762,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.24393,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.736,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2475798762,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.62774,
+        "L_depth_error_mm": 0.00138,
+        "L_tilt_deg": 0.00724,
+        "R_tip_mm": 2.09173,
+        "R_depth_error_mm": 0.00073,
+        "R_tilt_deg": 0.00149,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.7,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2475798762,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.86996,
+        "yaw_deg": 1.07086,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          25.92,
+          27.46
+        ]
+      },
+      "sim_s": 14.468,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2074685242,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.30334,
+        "yaw_deg": 1.15032,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.244,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2074685242,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.24447,
+        "base_deg": 0.14908,
+        "base_mm": 0.05663,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.716,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2074685242,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 2.31543,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.592,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2074685242,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 0.39702,
+        "L_depth_error_mm": 0.00052,
+        "L_tilt_deg": 0.00028,
+        "R_tip_mm": 1.07868,
+        "R_depth_error_mm": 0.00066,
+        "R_tilt_deg": 0.00053,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.94,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2074685242,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.57969,
+        "yaw_deg": 1.13399,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          22.92,
+          28.44
+        ]
+      },
+      "sim_s": 15.144,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2596011763,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.21878,
+        "yaw_deg": 0.76062,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 17.084,
+      "moves": 41
+    },
+    {
+      "task": "cube",
+      "seed": 2596011763,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.07853,
+        "base_deg": 1.32289,
+        "base_mm": 1.40439,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.596,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2596011763,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.98093,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.604,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2596011763,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.64407,
+        "L_depth_error_mm": 0.00138,
+        "L_tilt_deg": 0.00719,
+        "R_tip_mm": 1.7505,
+        "R_depth_error_mm": 0.00141,
+        "R_tilt_deg": 0.00818,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.352,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2596011763,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.57464,
+        "yaw_deg": 0.75549,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          23.99,
+          21.07
+        ]
+      },
+      "sim_s": 20.008,
+      "moves": 58
+    },
+    {
+      "task": "jepa",
+      "seed": 2478157991,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.60336,
+        "yaw_deg": 1.17644,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.4,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2478157991,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.69713,
+        "base_deg": 0.11926,
+        "base_mm": 0.69483,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.7,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2478157991,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.11281,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.372,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2478157991,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.68053,
+        "L_depth_error_mm": 0.00065,
+        "L_tilt_deg": 0.00046,
+        "R_tip_mm": 1.52911,
+        "R_depth_error_mm": 0.00089,
+        "R_tilt_deg": 0.00541,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.208,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2478157991,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.30231,
+        "yaw_deg": 0.84942,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          41.04,
+          49.65
+        ]
+      },
+      "sim_s": 16.08,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2080517710,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.34632,
+        "yaw_deg": 1.05219,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 16.98,
+      "moves": 49
+    },
+    {
+      "task": "cube",
+      "seed": 2080517710,
+      "ok": false,
+      "fail": [
+        "turn_error_deg"
+      ],
+      "metrics": {
+        "turn_error_deg": 3.2138,
+        "base_deg": 2.07141,
+        "base_mm": 1.17379,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.56,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2080517710,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.93613,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.688,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2080517710,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 0.58715,
+        "L_depth_error_mm": 0.00052,
+        "L_tilt_deg": 0.00026,
+        "R_tip_mm": 1.63206,
+        "R_depth_error_mm": 0.00068,
+        "R_tilt_deg": 0.00094,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.948,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2080517710,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.58621,
+        "yaw_deg": 0.89295,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          29.6,
+          31.64
+        ]
+      },
+      "sim_s": 16.196,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2216782336,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.9516,
+        "yaw_deg": 1.40005,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.34,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2216782336,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.37552,
+        "base_deg": 0.83538,
+        "base_mm": 1.84043,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.584,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2216782336,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.23661,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.132,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2216782336,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.28794,
+        "L_depth_error_mm": 0.00066,
+        "L_tilt_deg": 0.00047,
+        "R_tip_mm": 0.1136,
+        "R_depth_error_mm": 0.00052,
+        "R_tilt_deg": 0.00022,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.976,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2216782336,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.54324,
+        "yaw_deg": 0.95885,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          35.24,
+          49.12
+        ]
+      },
+      "sim_s": 16.6,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2642566756,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.67487,
+        "yaw_deg": 1.92065,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 19.268,
+      "moves": 49
+    },
+    {
+      "task": "cube",
+      "seed": 2642566756,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.86074,
+        "base_deg": 0.06288,
+        "base_mm": 0.50971,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.776,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2642566756,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.519,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.556,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2642566756,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.16377,
+        "L_depth_error_mm": 0.00069,
+        "L_tilt_deg": 0.00124,
+        "R_tip_mm": 0.41088,
+        "R_depth_error_mm": 0.00052,
+        "R_tilt_deg": 0.00022,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.924,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2642566756,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.09363,
+        "yaw_deg": 0.83757,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          23.73,
+          23.12
+        ]
+      },
+      "sim_s": 15.9,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2776394792,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.55241,
+        "yaw_deg": 0.53335,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.34,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2776394792,
+      "ok": false,
+      "fail": [
+        "turn_error_deg"
+      ],
+      "metrics": {
+        "turn_error_deg": 3.38712,
+        "base_deg": 1.35515,
+        "base_mm": 1.89014,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.548,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2776394792,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.60069,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.472,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2776394792,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.39096,
+        "L_depth_error_mm": 0.00122,
+        "L_tilt_deg": 0.00194,
+        "R_tip_mm": 1.15303,
+        "R_depth_error_mm": 0.00065,
+        "R_tilt_deg": 0.0009,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.972,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2776394792,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.53012,
+        "yaw_deg": 0.74703,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          23.89,
+          21.72
+        ]
+      },
+      "sim_s": 17.656,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2691610379,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 3.37922,
+        "yaw_deg": 1.91077,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 16.336,
+      "moves": 41
+    },
+    {
+      "task": "cube",
+      "seed": 2691610379,
+      "ok": false,
+      "fail": [
+        "turn_error_deg"
+      ],
+      "metrics": {
+        "turn_error_deg": 3.54689,
+        "base_deg": 0.62428,
+        "base_mm": 1.31701,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.632,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2691610379,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.36722,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.5,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2691610379,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 0.77411,
+        "L_depth_error_mm": 0.00052,
+        "L_tilt_deg": 0.00026,
+        "R_tip_mm": 3.08904,
+        "R_depth_error_mm": 0.00063,
+        "R_tilt_deg": 0.04442,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.756,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2691610379,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.77193,
+        "yaw_deg": 1.22133,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          23.08,
+          27.11
+        ]
+      },
+      "sim_s": 17.052,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2859966314,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.87729,
+        "yaw_deg": 0.70969,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.144,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2859966314,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.16906,
+        "base_deg": 0.02073,
+        "base_mm": 1.08941,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.764,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2859966314,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.89836,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.228,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2859966314,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.32295,
+        "L_depth_error_mm": 0.00121,
+        "L_tilt_deg": 0.0028,
+        "R_tip_mm": 2.25615,
+        "R_depth_error_mm": 0.00122,
+        "R_tilt_deg": 0.00194,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.224,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2859966314,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.81969,
+        "yaw_deg": 0.83933,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          32.68,
+          38.08
+        ]
+      },
+      "sim_s": 15.624,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2294662034,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.53539,
+        "yaw_deg": 0.85984,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.4,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2294662034,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.0255,
+        "base_deg": 0.134,
+        "base_mm": 0.9804,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.792,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2294662034,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.3002,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.228,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2294662034,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.61385,
+        "L_depth_error_mm": 0.0009,
+        "L_tilt_deg": 0.00516,
+        "R_tip_mm": 1.37397,
+        "R_depth_error_mm": 0.00066,
+        "R_tilt_deg": 0.00048,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.888,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2294662034,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.15925,
+        "yaw_deg": 0.9724,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          20.65,
+          25.82
+        ]
+      },
+      "sim_s": 16.3,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2118263082,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.51748,
+        "yaw_deg": 0.7983,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.496,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2118263082,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.53454,
+        "base_deg": 0.37053,
+        "base_mm": 1.10053,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.66,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2118263082,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.64369,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 6.884,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2118263082,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.65305,
+        "L_depth_error_mm": 0.00066,
+        "L_tilt_deg": 0.00048,
+        "R_tip_mm": 1.62966,
+        "R_depth_error_mm": 0.00066,
+        "R_tilt_deg": 0.00051,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.656,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2118263082,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.30368,
+        "yaw_deg": 1.50064,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          38.64,
+          38.53
+        ]
+      },
+      "sim_s": 14.492,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2705358163,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.35854,
+        "yaw_deg": 1.80633,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 15.868,
+      "moves": 41
+    },
+    {
+      "task": "cube",
+      "seed": 2705358163,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.43389,
+        "base_deg": 0.46155,
+        "base_mm": 0.74011,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.676,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2705358163,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.57303,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.408,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2705358163,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 0.37475,
+        "L_depth_error_mm": 0.00619,
+        "L_tilt_deg": 0.04186,
+        "R_tip_mm": 1.60082,
+        "R_depth_error_mm": 0.00135,
+        "R_tilt_deg": 0.00605,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.252,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2705358163,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.14507,
+        "yaw_deg": 1.7667,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          24.56,
+          30.32
+        ]
+      },
+      "sim_s": 17.58,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2574695807,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 3.22161,
+        "yaw_deg": 0.52619,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 15.116,
+      "moves": 41
+    },
+    {
+      "task": "cube",
+      "seed": 2574695807,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.10307,
+        "base_deg": 0.99758,
+        "base_mm": 0.77952,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.812,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2574695807,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.70962,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.32,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2574695807,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.89745,
+        "L_depth_error_mm": 0.00066,
+        "L_tilt_deg": 0.00054,
+        "R_tip_mm": 2.38772,
+        "R_depth_error_mm": 0.00136,
+        "R_tilt_deg": 0.00674,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.136,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2574695807,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.66481,
+        "yaw_deg": 0.99262,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          36.33,
+          39.58
+        ]
+      },
+      "sim_s": 15.052,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2699652699,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.0727,
+        "yaw_deg": 0.9276,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.004,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2699652699,
+      "ok": false,
+      "fail": [
+        "turn_error_deg"
+      ],
+      "metrics": {
+        "turn_error_deg": 3.02849,
+        "base_deg": 0.24336,
+        "base_mm": 0.59316,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.592,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2699652699,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.48358,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.42,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2699652699,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.7919,
+        "L_depth_error_mm": 0.00122,
+        "L_tilt_deg": 0.00265,
+        "R_tip_mm": 0.29677,
+        "R_depth_error_mm": 0.00052,
+        "R_tilt_deg": 8e-05,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.056,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2699652699,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.02833,
+        "yaw_deg": 1.53694,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          25.65,
+          26.43
+        ]
+      },
+      "sim_s": 15.812,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2410178918,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.72048,
+        "yaw_deg": 0.71403,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 21.016,
+      "moves": 65
+    },
+    {
+      "task": "cube",
+      "seed": 2410178918,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.63078,
+        "base_deg": 0.01294,
+        "base_mm": 1.49583,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.632,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2410178918,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.58747,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.396,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2410178918,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.36942,
+        "L_depth_error_mm": 0.00078,
+        "L_tilt_deg": 0.00527,
+        "R_tip_mm": 0.52733,
+        "R_depth_error_mm": 0.00052,
+        "R_tilt_deg": 0.00026,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.204,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2410178918,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.8916,
+        "yaw_deg": 1.17414,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          34.06,
+          38.46
+        ]
+      },
+      "sim_s": 21.464,
+      "moves": 58
+    },
+    {
+      "task": "jepa",
+      "seed": 2371311462,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.92235,
+        "yaw_deg": 1.36878,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.528,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2371311462,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.04346,
+        "base_deg": 0.19079,
+        "base_mm": 1.62053,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.608,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2371311462,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.7559,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.564,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2371311462,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.37009,
+        "L_depth_error_mm": 0.00121,
+        "L_tilt_deg": 0.00193,
+        "R_tip_mm": 2.63604,
+        "R_depth_error_mm": 0.00121,
+        "R_tilt_deg": 0.00336,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.392,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2371311462,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.30575,
+        "yaw_deg": 0.59516,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          29.55,
+          25.72
+        ]
+      },
+      "sim_s": 15.956,
+      "moves": 45
+    },
+    {
+      "task": "jepa",
+      "seed": 2629078026,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.67936,
+        "yaw_deg": 0.65539,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.752,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2629078026,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.12112,
+        "base_deg": 0.17043,
+        "base_mm": 2.5035,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.572,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2629078026,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 2.53357,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.624,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2629078026,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.29158,
+        "L_depth_error_mm": 0.0012,
+        "L_tilt_deg": 0.00256,
+        "R_tip_mm": 3.41944,
+        "R_depth_error_mm": 0.00118,
+        "R_tilt_deg": 0.00142,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.912,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2629078026,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.75254,
+        "yaw_deg": 1.09959,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          33.99,
+          31.11
+        ]
+      },
+      "sim_s": 16.704,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2536707600,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.89523,
+        "yaw_deg": 1.54642,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 20.728,
+      "moves": 57
+    },
+    {
+      "task": "cube",
+      "seed": 2536707600,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.4158,
+        "base_deg": 1.02215,
+        "base_mm": 0.52897,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.728,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2536707600,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.64108,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.476,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2536707600,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.74221,
+        "L_depth_error_mm": 0.00066,
+        "L_tilt_deg": 0.00051,
+        "R_tip_mm": 1.62129,
+        "R_depth_error_mm": 0.00078,
+        "R_tilt_deg": 0.00499,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.736,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2536707600,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.44479,
+        "yaw_deg": 0.88061,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          34.54,
+          38.88
+        ]
+      },
+      "sim_s": 15.132,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2860907273,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.79679,
+        "yaw_deg": 0.82795,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 15.972,
+      "moves": 41
+    },
+    {
+      "task": "cube",
+      "seed": 2860907273,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.98399,
+        "base_deg": 0.84848,
+        "base_mm": 1.17151,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.624,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2860907273,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.8146,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.716,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2860907273,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.39554,
+        "L_depth_error_mm": 0.00078,
+        "L_tilt_deg": 0.00505,
+        "R_tip_mm": 0.5947,
+        "R_depth_error_mm": 0.00052,
+        "R_tilt_deg": 0.00017,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.408,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2860907273,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.35234,
+        "yaw_deg": 0.66084,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          32.16,
+          40.81
+        ]
+      },
+      "sim_s": 17.044,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2715063995,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.55498,
+        "yaw_deg": 0.37133,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.704,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2715063995,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.16769,
+        "base_deg": 0.11767,
+        "base_mm": 0.32617,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.716,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2715063995,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.74606,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.58,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2715063995,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.58006,
+        "L_depth_error_mm": 0.00121,
+        "L_tilt_deg": 0.00196,
+        "R_tip_mm": 2.35027,
+        "R_depth_error_mm": 0.00066,
+        "R_tilt_deg": 0.00055,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.764,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2715063995,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.10744,
+        "yaw_deg": 0.57943,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          23.06,
+          34.05
+        ]
+      },
+      "sim_s": 14.684,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2848532766,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.55118,
+        "yaw_deg": 0.48156,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 18.372,
+      "moves": 36
+    },
+    {
+      "task": "cube",
+      "seed": 2848532766,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.78329,
+        "base_deg": 0.44435,
+        "base_mm": 1.18353,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.812,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2848532766,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.92784,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.768,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2848532766,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.31245,
+        "L_depth_error_mm": 0.00069,
+        "L_tilt_deg": 0.00161,
+        "R_tip_mm": 1.51525,
+        "R_depth_error_mm": 0.00066,
+        "R_tilt_deg": 0.00052,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.956,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2848532766,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 3.06546,
+        "yaw_deg": 0.94051,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          26.39,
+          27.07
+        ]
+      },
+      "sim_s": 18.52,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2592352699,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.14855,
+        "yaw_deg": 0.47671,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.056,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2592352699,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.13695,
+        "base_deg": 0.85367,
+        "base_mm": 1.31731,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.74,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2592352699,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.72953,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.412,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2592352699,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.19024,
+        "L_depth_error_mm": 0.00074,
+        "L_tilt_deg": 0.00062,
+        "R_tip_mm": 1.93125,
+        "R_depth_error_mm": 0.00139,
+        "R_tilt_deg": 0.00728,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.496,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2592352699,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.97153,
+        "yaw_deg": 0.62316,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          33.45,
+          39.19
+        ]
+      },
+      "sim_s": 18.468,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2694095641,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.50836,
+        "yaw_deg": 1.02985,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 19.74,
+      "moves": 57
+    },
+    {
+      "task": "cube",
+      "seed": 2694095641,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.52819,
+        "base_deg": 0.48928,
+        "base_mm": 1.42252,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.556,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2694095641,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.40532,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.46,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2694095641,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.03086,
+        "L_depth_error_mm": 0.00068,
+        "L_tilt_deg": 0.00137,
+        "R_tip_mm": 0.92534,
+        "R_depth_error_mm": 0.00052,
+        "R_tilt_deg": 0.00024,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.916,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2694095641,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.81422,
+        "yaw_deg": 1.39556,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          33.63,
+          44.18
+        ]
+      },
+      "sim_s": 16.276,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2638804548,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.87575,
+        "yaw_deg": 0.72846,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 15.168,
+      "moves": 36
+    },
+    {
+      "task": "cube",
+      "seed": 2638804548,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.29416,
+        "base_deg": 0.52661,
+        "base_mm": 0.89981,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.656,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2638804548,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.41938,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.428,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2638804548,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.97143,
+        "L_depth_error_mm": 0.00069,
+        "L_tilt_deg": 0.00168,
+        "R_tip_mm": 1.26042,
+        "R_depth_error_mm": 0.00068,
+        "R_tilt_deg": 0.00104,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.728,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2638804548,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.21794,
+        "yaw_deg": 1.32278,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          20.14,
+          32.32
+        ]
+      },
+      "sim_s": 15.504,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2319507634,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.06933,
+        "yaw_deg": 0.90443,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 16.604,
+      "moves": 41
+    },
+    {
+      "task": "cube",
+      "seed": 2319507634,
+      "ok": false,
+      "fail": [
+        "turn_error_deg"
+      ],
+      "metrics": {
+        "turn_error_deg": 3.07031,
+        "base_deg": 0.80382,
+        "base_mm": 2.18496,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.836,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2319507634,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.28878,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.476,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2319507634,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.51326,
+        "L_depth_error_mm": 0.00075,
+        "L_tilt_deg": 0.00076,
+        "R_tip_mm": 0.35121,
+        "R_depth_error_mm": 0.00052,
+        "R_tilt_deg": 0.00018,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.588,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2319507634,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 0.85535,
+        "yaw_deg": 0.86485,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          34.28,
+          37.34
+        ]
+      },
+      "sim_s": 17.68,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2157981748,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.53275,
+        "yaw_deg": 0.97601,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.188,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2157981748,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.32955,
+        "base_deg": 0.43121,
+        "base_mm": 0.52123,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.676,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2157981748,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.93088,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.368,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2157981748,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.29501,
+        "L_depth_error_mm": 0.00076,
+        "L_tilt_deg": 0.00432,
+        "R_tip_mm": 1.31229,
+        "R_depth_error_mm": 0.00074,
+        "R_tilt_deg": 0.00087,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.264,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2157981748,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.86428,
+        "yaw_deg": 1.33864,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          39.08,
+          40.85
+        ]
+      },
+      "sim_s": 18.696,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2403426772,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.10627,
+        "yaw_deg": 0.41667,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 19.464,
+      "moves": 57
+    },
+    {
+      "task": "cube",
+      "seed": 2403426772,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.34912,
+        "base_deg": 0.67401,
+        "base_mm": 0.89544,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.672,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2403426772,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.04089,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.736,
+      "moves": 12
+    },
+    {
+      "task": "pods",
+      "seed": 2403426772,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.14972,
+        "L_depth_error_mm": 0.00134,
+        "L_tilt_deg": 0.00608,
+        "R_tip_mm": 2.63218,
+        "R_depth_error_mm": 0.00121,
+        "R_tilt_deg": 0.00186,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.584,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2403426772,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.31963,
+        "yaw_deg": 1.45919,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          25.3,
+          25.72
+        ]
+      },
+      "sim_s": 15.08,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2432493048,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.89896,
+        "yaw_deg": 1.60943,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.024,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2432493048,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.52289,
+        "base_deg": 1.30297,
+        "base_mm": 2.94409,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.6,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2432493048,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.65163,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.888,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2432493048,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.40438,
+        "L_depth_error_mm": 0.0013,
+        "L_tilt_deg": 0.00503,
+        "R_tip_mm": 0.40139,
+        "R_depth_error_mm": 0.00052,
+        "R_tilt_deg": 0.00024,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.048,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2432493048,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.47398,
+        "yaw_deg": 0.69126,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          34.79,
+          36.67
+        ]
+      },
+      "sim_s": 16.248,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2232454973,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.82479,
+        "yaw_deg": 1.08761,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 18.064,
+      "moves": 49
+    },
+    {
+      "task": "cube",
+      "seed": 2232454973,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.62086,
+        "base_deg": 0.57791,
+        "base_mm": 0.30705,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.836,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2232454973,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.32463,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.636,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2232454973,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.02887,
+        "L_depth_error_mm": 0.00078,
+        "L_tilt_deg": 0.00507,
+        "R_tip_mm": 1.28005,
+        "R_depth_error_mm": 0.00066,
+        "R_tilt_deg": 0.00054,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.648,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2232454973,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.16234,
+        "yaw_deg": 0.53875,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          22.76,
+          31.39
+        ]
+      },
+      "sim_s": 15.664,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2284119617,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.2721,
+        "yaw_deg": 1.05254,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 15.22,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2284119617,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.56084,
+        "base_deg": 0.51887,
+        "base_mm": 1.26869,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.78,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2284119617,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.48526,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.572,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2284119617,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.08351,
+        "L_depth_error_mm": 0.00066,
+        "L_tilt_deg": 0.0005,
+        "R_tip_mm": 3.07829,
+        "R_depth_error_mm": 0.00132,
+        "R_tilt_deg": 0.00597,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.044,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2284119617,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 3.71231,
+        "yaw_deg": 1.36679,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          30.97,
+          49.61
+        ]
+      },
+      "sim_s": 15.876,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2829909456,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.90078,
+        "yaw_deg": 1.87778,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 16.46,
+      "moves": 41
+    },
+    {
+      "task": "cube",
+      "seed": 2829909456,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.85812,
+        "base_deg": 0.76221,
+        "base_mm": 0.65716,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.544,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2829909456,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.41106,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.68,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2829909456,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.31286,
+        "L_depth_error_mm": 0.00068,
+        "L_tilt_deg": 0.00046,
+        "R_tip_mm": 2.69504,
+        "R_depth_error_mm": 0.00125,
+        "R_tilt_deg": 0.00337,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.508,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2829909456,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.75107,
+        "yaw_deg": 1.21119,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          29.62,
+          30.59
+        ]
+      },
+      "sim_s": 16.076,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2102806362,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.35254,
+        "yaw_deg": 0.80123,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 17.508,
+      "moves": 49
+    },
+    {
+      "task": "cube",
+      "seed": 2102806362,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.16928,
+        "base_deg": 0.57672,
+        "base_mm": 1.60467,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.532,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2102806362,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 2.55387,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.692,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2102806362,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.25222,
+        "L_depth_error_mm": 0.00074,
+        "L_tilt_deg": 0.00077,
+        "R_tip_mm": 1.53756,
+        "R_depth_error_mm": 0.0009,
+        "R_tilt_deg": 0.00511,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.784,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2102806362,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.6093,
+        "yaw_deg": 2.0035,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          19.91,
+          26.08
+        ]
+      },
+      "sim_s": 15.768,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2842035561,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.92411,
+        "yaw_deg": 1.18005,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 20.088,
+      "moves": 57
+    },
+    {
+      "task": "cube",
+      "seed": 2842035561,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.41087,
+        "base_deg": 0.17996,
+        "base_mm": 1.07686,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.796,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2842035561,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.70136,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.28,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2842035561,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.77598,
+        "L_depth_error_mm": 0.00147,
+        "L_tilt_deg": 0.01043,
+        "R_tip_mm": 1.58942,
+        "R_depth_error_mm": 0.00246,
+        "R_tilt_deg": 0.06935,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.292,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2842035561,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.75806,
+        "yaw_deg": 1.04745,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          20.59,
+          27.59
+        ]
+      },
+      "sim_s": 21.712,
+      "moves": 66
+    },
+    {
+      "task": "jepa",
+      "seed": 2693031399,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.89919,
+        "yaw_deg": 1.4083,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 15.264,
+      "moves": 41
+    },
+    {
+      "task": "cube",
+      "seed": 2693031399,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.5927,
+        "base_deg": 0.31017,
+        "base_mm": 1.31413,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.6,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2693031399,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.55632,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.4,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2693031399,
+      "ok": false,
+      "fail": [
+        "earbud not seated: R",
+        "R_tip_mm",
+        "R_depth_error_mm"
+      ],
+      "metrics": {
+        "L_tip_mm": 1.21928,
+        "L_depth_error_mm": 0.00075,
+        "L_tilt_deg": 0.00232,
+        "R_tip_mm": 8.85896,
+        "R_depth_error_mm": 115.94194,
+        "R_tilt_deg": 0.67719,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 8.916,
+      "moves": 25
+    },
+    {
+      "task": "disturb",
+      "seed": 2693031399,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.47445,
+        "yaw_deg": 1.4048,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          21.51,
+          23.6
+        ]
+      },
+      "sim_s": 17.596,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2272479307,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.67452,
+        "yaw_deg": 0.78973,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 15.984,
+      "moves": 43
+    },
+    {
+      "task": "cube",
+      "seed": 2272479307,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.55846,
+        "base_deg": 0.31043,
+        "base_mm": 1.33631,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.676,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2272479307,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.38053,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.568,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2272479307,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.01499,
+        "L_depth_error_mm": 0.00148,
+        "L_tilt_deg": 0.01192,
+        "R_tip_mm": 1.50417,
+        "R_depth_error_mm": 0.00078,
+        "R_tilt_deg": 0.00502,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.148,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2272479307,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.88491,
+        "yaw_deg": 1.16219,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          36.83,
+          37.77
+        ]
+      },
+      "sim_s": 22.128,
+      "moves": 74
+    },
+    {
+      "task": "jepa",
+      "seed": 2830038460,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.71144,
+        "yaw_deg": 1.4057,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 19.372,
+      "moves": 49
+    },
+    {
+      "task": "cube",
+      "seed": 2830038460,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 2.83659,
+        "base_deg": 0.86702,
+        "base_mm": 3.33057,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.776,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2830038460,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.80294,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.3,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2830038460,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.05698,
+        "L_depth_error_mm": 0.00066,
+        "L_tilt_deg": 0.00054,
+        "R_tip_mm": 1.07786,
+        "R_depth_error_mm": 0.00078,
+        "R_tilt_deg": 0.00505,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.304,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2830038460,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.80377,
+        "yaw_deg": 0.62011,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          22.82,
+          32.43
+        ]
+      },
+      "sim_s": 18.092,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2147204128,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.80221,
+        "yaw_deg": 0.65708,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 23.636,
+      "moves": 73
+    },
+    {
+      "task": "cube",
+      "seed": 2147204128,
+      "ok": false,
+      "fail": [
+        "turn_error_deg"
+      ],
+      "metrics": {
+        "turn_error_deg": 5.69262,
+        "base_deg": 0.78287,
+        "base_mm": 0.51714,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.568,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2147204128,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 2.27698,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.224,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2147204128,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 3.11027,
+        "L_depth_error_mm": 0.0012,
+        "L_tilt_deg": 0.00157,
+        "R_tip_mm": 1.97479,
+        "R_depth_error_mm": 0.0014,
+        "R_tilt_deg": 0.009,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.912,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2147204128,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.00238,
+        "yaw_deg": 0.61786,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          40.99,
+          38.64
+        ]
+      },
+      "sim_s": 17.66,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2806133243,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.17603,
+        "yaw_deg": 1.00636,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.604,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2806133243,
+      "ok": false,
+      "fail": [
+        "turn_error_deg"
+      ],
+      "metrics": {
+        "turn_error_deg": 4.3043,
+        "base_deg": 0.37393,
+        "base_mm": 1.12502,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.644,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2806133243,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.81702,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.432,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2806133243,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.53265,
+        "L_depth_error_mm": 0.00077,
+        "L_tilt_deg": 0.0036,
+        "R_tip_mm": 1.32469,
+        "R_depth_error_mm": 0.00066,
+        "R_tilt_deg": 0.00052,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.692,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2806133243,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.72347,
+        "yaw_deg": 0.82493,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          18.48,
+          23.4
+        ]
+      },
+      "sim_s": 20.12,
+      "moves": 58
+    },
+    {
+      "task": "jepa",
+      "seed": 2829696305,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.50132,
+        "yaw_deg": 1.44353,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.308,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2829696305,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.75228,
+        "base_deg": 0.83925,
+        "base_mm": 1.6851,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.728,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2829696305,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.08551,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.688,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2829696305,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.8234,
+        "L_depth_error_mm": 0.00142,
+        "L_tilt_deg": 0.00841,
+        "R_tip_mm": 1.62683,
+        "R_depth_error_mm": 0.00139,
+        "R_tilt_deg": 0.00703,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.928,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2829696305,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.69006,
+        "yaw_deg": 1.3446,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          35.79,
+          33.77
+        ]
+      },
+      "sim_s": 17.272,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2735758851,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.58497,
+        "yaw_deg": 1.00757,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 21.724,
+      "moves": 57
+    },
+    {
+      "task": "cube",
+      "seed": 2735758851,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.7354,
+        "base_deg": 0.01467,
+        "base_mm": 0.90597,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.652,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2735758851,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.79551,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.592,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2735758851,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.33947,
+        "L_depth_error_mm": 0.00065,
+        "L_tilt_deg": 0.00043,
+        "R_tip_mm": 0.64503,
+        "R_depth_error_mm": 0.00052,
+        "R_tilt_deg": 0.00029,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.784,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2735758851,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.47437,
+        "yaw_deg": 1.65775,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          37.47,
+          44.91
+        ]
+      },
+      "sim_s": 17.332,
+      "moves": 51
+    },
+    {
+      "task": "jepa",
+      "seed": 2856208742,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 0.99004,
+        "yaw_deg": 1.59429,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 15.152,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2856208742,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 2.09741,
+        "base_deg": 0.75355,
+        "base_mm": 1.03347,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.832,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2856208742,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.28701,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.58,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2856208742,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.96741,
+        "L_depth_error_mm": 0.00129,
+        "L_tilt_deg": 0.00485,
+        "R_tip_mm": 1.22891,
+        "R_depth_error_mm": 0.00073,
+        "R_tilt_deg": 0.00061,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.044,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2856208742,
+      "ok": false,
+      "fail": [
+        "placement budget exceeded"
+      ],
+      "metrics": {
+        "xy_mm": 1.4731,
+        "yaw_deg": 1.24193,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          25.24,
+          32.97
+        ]
+      },
+      "sim_s": 28.904,
+      "moves": 98
+    },
+    {
+      "task": "jepa",
+      "seed": 2231619439,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.29881,
+        "yaw_deg": 1.01643,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.556,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2231619439,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.45762,
+        "base_deg": 0.02381,
+        "base_mm": 0.86699,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.604,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2231619439,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.47939,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.572,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2231619439,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.87158,
+        "L_depth_error_mm": 0.00073,
+        "L_tilt_deg": 0.00326,
+        "R_tip_mm": 0.2009,
+        "R_depth_error_mm": 0.00052,
+        "R_tilt_deg": 0.00045,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.412,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2231619439,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.1708,
+        "yaw_deg": 0.76115,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          27.81,
+          43.19
+        ]
+      },
+      "sim_s": 18.78,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2636234049,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.66231,
+        "yaw_deg": 0.732,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.656,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2636234049,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.71494,
+        "base_deg": 0.8017,
+        "base_mm": 1.16139,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.66,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2636234049,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.57935,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.352,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2636234049,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.3066,
+        "L_depth_error_mm": 0.00122,
+        "L_tilt_deg": 0.00208,
+        "R_tip_mm": 2.2982,
+        "R_depth_error_mm": 0.00068,
+        "R_tilt_deg": 0.00132,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.756,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2636234049,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 0.94001,
+        "yaw_deg": 0.8476,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          24.19,
+          27.02
+        ]
+      },
+      "sim_s": 18.484,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2799398417,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.96156,
+        "yaw_deg": 0.96457,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.416,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2799398417,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.68604,
+        "base_deg": 0.35928,
+        "base_mm": 1.05336,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.7,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2799398417,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.27404,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.436,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2799398417,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.12483,
+        "L_depth_error_mm": 0.00067,
+        "L_tilt_deg": 0.00093,
+        "R_tip_mm": 0.63034,
+        "R_depth_error_mm": 0.00052,
+        "R_tilt_deg": 8e-05,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.228,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2799398417,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.38609,
+        "yaw_deg": 0.87967,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          32.78,
+          40.9
+        ]
+      },
+      "sim_s": 16.028,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2128870872,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.41701,
+        "yaw_deg": 1.05337,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.644,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2128870872,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.99471,
+        "base_deg": 0.14609,
+        "base_mm": 1.96552,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.664,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2128870872,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 2.75912,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.896,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2128870872,
+      "ok": false,
+      "fail": [
+        "earbud not seated: L",
+        "R_tip_mm",
+        "R_depth_error_mm",
+        "R_tilt_deg",
+        "missing lift",
+        "lid_deg"
+      ],
+      "metrics": {
+        "L_tip_mm": 3.18196,
+        "L_depth_error_mm": 0.00056,
+        "L_tilt_deg": 0.04579,
+        "R_tip_mm": 61.39545,
+        "R_depth_error_mm": 2.99148,
+        "R_tilt_deg": 89.98871,
+        "lid_deg": 101.46278
+      },
+      "sim_s": 4.16,
+      "moves": 10
+    },
+    {
+      "task": "disturb",
+      "seed": 2128870872,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.69233,
+        "yaw_deg": 1.04526,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          25.13,
+          25.67
+        ]
+      },
+      "sim_s": 15.524,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2002759404,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.75646,
+        "yaw_deg": 0.86983,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.26,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2002759404,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.25842,
+        "base_deg": 0.94182,
+        "base_mm": 0.97609,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.512,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2002759404,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.74092,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.548,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2002759404,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.79213,
+        "L_depth_error_mm": 0.00076,
+        "L_tilt_deg": 0.00434,
+        "R_tip_mm": 1.51976,
+        "R_depth_error_mm": 0.00086,
+        "R_tilt_deg": 0.00517,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.116,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2002759404,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.45768,
+        "yaw_deg": 0.79148,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          36.28,
+          34.3
+        ]
+      },
+      "sim_s": 20.12,
+      "moves": 58
+    },
+    {
+      "task": "jepa",
+      "seed": 2177314215,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.86743,
+        "yaw_deg": 0.98305,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.308,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2177314215,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.0405,
+        "base_deg": 0.63674,
+        "base_mm": 1.49339,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.588,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2177314215,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.37013,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.508,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2177314215,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.28586,
+        "L_depth_error_mm": 0.00066,
+        "L_tilt_deg": 0.00047,
+        "R_tip_mm": 1.23736,
+        "R_depth_error_mm": 0.00067,
+        "R_tilt_deg": 0.00131,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.252,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2177314215,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.32955,
+        "yaw_deg": 0.34795,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          30.46,
+          36.49
+        ]
+      },
+      "sim_s": 15.36,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2541643191,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.70739,
+        "yaw_deg": 1.5353,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.976,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2541643191,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.635,
+        "base_deg": 0.79681,
+        "base_mm": 1.72844,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.692,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2541643191,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.05741,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.472,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2541643191,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.44146,
+        "L_depth_error_mm": 0.00073,
+        "L_tilt_deg": 0.00295,
+        "R_tip_mm": 1.22328,
+        "R_depth_error_mm": 0.00071,
+        "R_tilt_deg": 0.0006,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.2,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2541643191,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.85171,
+        "yaw_deg": 2.32568,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          26.26,
+          23.65
+        ]
+      },
+      "sim_s": 18.316,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2898906873,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.77042,
+        "yaw_deg": 1.13541,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.948,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2898906873,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.18358,
+        "base_deg": 0.48597,
+        "base_mm": 0.64969,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.652,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2898906873,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.78116,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.604,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2898906873,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.09235,
+        "L_depth_error_mm": 0.00077,
+        "L_tilt_deg": 0.00423,
+        "R_tip_mm": 1.89784,
+        "R_depth_error_mm": 0.00072,
+        "R_tilt_deg": 0.00263,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.884,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2898906873,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.67708,
+        "yaw_deg": 0.8138,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          34.13,
+          31.09
+        ]
+      },
+      "sim_s": 18.1,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2816977959,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.03783,
+        "yaw_deg": 1.36669,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.912,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2816977959,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 2.69829,
+        "base_deg": 0.00308,
+        "base_mm": 1.55238,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.576,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2816977959,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.16753,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.716,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2816977959,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 2.24628,
+        "L_depth_error_mm": 0.00077,
+        "L_tilt_deg": 0.00514,
+        "R_tip_mm": 2.26102,
+        "R_depth_error_mm": 0.00072,
+        "R_tilt_deg": 0.00288,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.812,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2816977959,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.07938,
+        "yaw_deg": 1.59846,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          40.18,
+          44.44
+        ]
+      },
+      "sim_s": 16.004,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2565697691,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.74488,
+        "yaw_deg": 1.08473,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.192,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2565697691,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.36205,
+        "base_deg": 1.75981,
+        "base_mm": 1.13806,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.712,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2565697691,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.05165,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.66,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2565697691,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.40897,
+        "L_depth_error_mm": 0.0007,
+        "L_tilt_deg": 0.00175,
+        "R_tip_mm": 0.46243,
+        "R_depth_error_mm": 0.00052,
+        "R_tilt_deg": 0.00022,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.644,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2565697691,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.14691,
+        "yaw_deg": 1.18831,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          22.13,
+          33.79
+        ]
+      },
+      "sim_s": 16.684,
+      "moves": 50
+    },
+    {
+      "task": "jepa",
+      "seed": 2487263671,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.452,
+        "yaw_deg": 1.70762,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.588,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2487263671,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.10007,
+        "base_deg": 0.66441,
+        "base_mm": 1.91615,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.584,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2487263671,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.58356,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.332,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2487263671,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.49303,
+        "L_depth_error_mm": 0.00068,
+        "L_tilt_deg": 0.00099,
+        "R_tip_mm": 1.23039,
+        "R_depth_error_mm": 0.00071,
+        "R_tilt_deg": 0.00154,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.176,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2487263671,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.13277,
+        "yaw_deg": 0.85396,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          21.21,
+          30.11
+        ]
+      },
+      "sim_s": 15.3,
+      "moves": 42
+    },
+    {
+      "task": "jepa",
+      "seed": 2838359405,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.56555,
+        "yaw_deg": 0.62843,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.732,
+      "moves": 41
+    },
+    {
+      "task": "cube",
+      "seed": 2838359405,
+      "ok": false,
+      "fail": [
+        "turn_error_deg"
+      ],
+      "metrics": {
+        "turn_error_deg": 4.88964,
+        "base_deg": 0.53391,
+        "base_mm": 1.58201,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.568,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2838359405,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 1.3782,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.536,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2838359405,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.76868,
+        "L_depth_error_mm": 0.00138,
+        "L_tilt_deg": 0.00706,
+        "R_tip_mm": 2.04931,
+        "R_depth_error_mm": 0.00145,
+        "R_tilt_deg": 0.01193,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.764,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2838359405,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.0387,
+        "yaw_deg": 1.80946,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          29.72,
+          31.2
+        ]
+      },
+      "sim_s": 20.048,
+      "moves": 58
+    },
+    {
+      "task": "jepa",
+      "seed": 2571020959,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.76736,
+        "yaw_deg": 0.98051,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 14.804,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2571020959,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 0.46014,
+        "base_deg": 0.26567,
+        "base_mm": 0.42045,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.796,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2571020959,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 0.70779,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.488,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2571020959,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.50317,
+        "L_depth_error_mm": 0.00123,
+        "L_tilt_deg": 0.00337,
+        "R_tip_mm": 0.24496,
+        "R_depth_error_mm": 0.00052,
+        "R_tilt_deg": 0.0002,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 9.756,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2571020959,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 0.94242,
+        "yaw_deg": 0.85391,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          28.34,
+          25.02
+        ]
+      },
+      "sim_s": 20.48,
+      "moves": 58
+    },
+    {
+      "task": "jepa",
+      "seed": 2150307114,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 1.63352,
+        "yaw_deg": 0.72698,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096
+      },
+      "sim_s": 13.668,
+      "moves": 33
+    },
+    {
+      "task": "cube",
+      "seed": 2150307114,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "turn_error_deg": 1.59655,
+        "base_deg": 1.5283,
+        "base_mm": 0.57788,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.504,
+      "moves": 15
+    },
+    {
+      "task": "marker",
+      "seed": 2150307114,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "tip_mm": 2.7533,
+        "bottom_error_mm": 0.00261,
+        "tilt_deg": 0.0
+      },
+      "sim_s": 5.432,
+      "moves": 11
+    },
+    {
+      "task": "pods",
+      "seed": 2150307114,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "L_tip_mm": 1.42489,
+        "L_depth_error_mm": 0.00077,
+        "L_tilt_deg": 0.0041,
+        "R_tip_mm": 0.92808,
+        "R_depth_error_mm": 0.00056,
+        "R_tilt_deg": 0.00037,
+        "lid_deg": 0.23739
+      },
+      "sim_s": 10.552,
+      "moves": 26
+    },
+    {
+      "task": "disturb",
+      "seed": 2150307114,
+      "ok": true,
+      "fail": [],
+      "metrics": {
+        "xy_mm": 2.32434,
+        "yaw_deg": 0.90559,
+        "tilt_deg": 0.001,
+        "z_error_mm": 0.00096,
+        "pushes_mm": [
+          39.53,
+          35.03
+        ]
+      },
+      "sim_s": 15.384,
+      "moves": 42
+    }
+  ]
+}

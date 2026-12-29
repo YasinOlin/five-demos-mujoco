@@ -1,0 +1,1624 @@
+{
+  "info": {
+    "policy_bytes": 4796,
+    "policy_sha256": "55726b65d0c6b99b2cf3e1e2b3f6c39126de3e36e2b35d4671341718a862c0af",
+    "script_sha256": "910381229530da12687d8701062df77186df6ffdc482f82a42569d71023aeacd"
+  },
+  "n": 24,
+  "passed": {
+    "feedback": 24,
+    "clean": 24,
+    "replay": 0
+  },
+  "episodes": [
+    {
+      "seed": 600,
+      "pushes": [
+        [
+          0.496,
+          "J"
+        ],
+        [
+          5.8,
+          "E"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 600,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.70101,
+          "yaw_deg": 0.48934,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            41.41,
+            46.76
+          ]
+        },
+        "sim_s": 15.56,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 600,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.61319,
+          "yaw_deg": 0.48193,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 13.564,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 600,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 213.35844,
+          "yaw_deg": 145.12669,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            41.41,
+            46.91
+          ]
+        },
+        "sim_s": 13.564,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 601,
+      "pushes": [
+        [
+          0.492,
+          "J"
+        ],
+        [
+          3.124,
+          "J"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 601,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.7341,
+          "yaw_deg": 0.38727,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            30.92,
+            44.32
+          ]
+        },
+        "sim_s": 15.596,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 601,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.41858,
+          "yaw_deg": 0.69627,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 13.684,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 601,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "tilt_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 212.92763,
+          "yaw_deg": 35.69541,
+          "tilt_deg": 179.99915,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            30.92,
+            44.66
+          ]
+        },
+        "sim_s": 13.684,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 602,
+      "pushes": [
+        [
+          0.352,
+          "J"
+        ],
+        [
+          2.752,
+          "J"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 602,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.61935,
+          "yaw_deg": 0.40412,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            32.15,
+            34.62
+          ]
+        },
+        "sim_s": 15.62,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 602,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.69605,
+          "yaw_deg": 0.34108,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 13.78,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 602,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 234.83815,
+          "yaw_deg": 42.39894,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            32.15,
+            37.23
+          ]
+        },
+        "sim_s": 13.78,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 603,
+      "pushes": [
+        [
+          0.412,
+          "J"
+        ],
+        [
+          5.504,
+          "E"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 603,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.97714,
+          "yaw_deg": 0.60147,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            30.52,
+            35.18
+          ]
+        },
+        "sim_s": 15.216,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 603,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.68204,
+          "yaw_deg": 0.55845,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 13.184,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 603,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 127.3614,
+          "yaw_deg": 114.07039,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            30.52,
+            35.15
+          ]
+        },
+        "sim_s": 13.184,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 604,
+      "pushes": [
+        [
+          0.456,
+          "J"
+        ],
+        [
+          5.964,
+          "E"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 604,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 1.08481,
+          "yaw_deg": 0.63582,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            34.81,
+            39.24
+          ]
+        },
+        "sim_s": 15.864,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 604,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.59109,
+          "yaw_deg": 0.26569,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 13.984,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 604,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 199.64677,
+          "yaw_deg": 116.69745,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            34.81,
+            39.25
+          ]
+        },
+        "sim_s": 13.984,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 605,
+      "pushes": [
+        [
+          0.364,
+          "J"
+        ],
+        [
+          3.284,
+          "J"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 605,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.61576,
+          "yaw_deg": 0.34692,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            20.47,
+            28.71
+          ]
+        },
+        "sim_s": 16.968,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 605,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.30279,
+          "yaw_deg": 0.52888,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 15.096,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 605,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 284.29722,
+          "yaw_deg": 92.50971,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            20.47,
+            27.06
+          ]
+        },
+        "sim_s": 15.096,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 606,
+      "pushes": [
+        [
+          0.384,
+          "J"
+        ],
+        [
+          9.384,
+          "P"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 606,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.75352,
+          "yaw_deg": 0.70411,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            33.47,
+            30.61
+          ]
+        },
+        "sim_s": 15.892,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 606,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.40593,
+          "yaw_deg": 0.25386,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 13.964,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 606,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 192.52925,
+          "yaw_deg": 153.89167,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            33.47,
+            30.61
+          ]
+        },
+        "sim_s": 13.964,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 607,
+      "pushes": [
+        [
+          0.324,
+          "J"
+        ],
+        [
+          6.084,
+          "E"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 607,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.54427,
+          "yaw_deg": 0.32664,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            34.74,
+            49.22
+          ]
+        },
+        "sim_s": 15.7,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 607,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.44991,
+          "yaw_deg": 0.34893,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 13.76,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 607,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 269.62181,
+          "yaw_deg": 103.98474,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            34.74,
+            49.21
+          ]
+        },
+        "sim_s": 13.76,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 608,
+      "pushes": [
+        [
+          0.34,
+          "J"
+        ],
+        [
+          5.488,
+          "E"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 608,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 1.16129,
+          "yaw_deg": 0.57572,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            20.94,
+            31.21
+          ]
+        },
+        "sim_s": 14.58,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 608,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.93029,
+          "yaw_deg": 0.23549,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 12.688,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 608,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "tilt_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 219.60147,
+          "yaw_deg": 150.89495,
+          "tilt_deg": 179.99915,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            20.94,
+            31.2
+          ]
+        },
+        "sim_s": 12.688,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 609,
+      "pushes": [
+        [
+          0.392,
+          "J"
+        ],
+        [
+          9.796,
+          "P"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 609,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.68273,
+          "yaw_deg": 0.32782,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            25.33,
+            26.8
+          ]
+        },
+        "sim_s": 16.78,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 609,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.46909,
+          "yaw_deg": 0.15706,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 14.832,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 609,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg"
+        ],
+        "metrics": {
+          "xy_mm": 26.49118,
+          "yaw_deg": 4.11796,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            25.33,
+            26.8
+          ]
+        },
+        "sim_s": 14.832,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 610,
+      "pushes": [
+        [
+          0.456,
+          "J"
+        ],
+        [
+          9.012,
+          "P"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 610,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.66933,
+          "yaw_deg": 0.24914,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            37.08,
+            29.2
+          ]
+        },
+        "sim_s": 15.34,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 610,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.74364,
+          "yaw_deg": 0.35155,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 13.356,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 610,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 162.00387,
+          "yaw_deg": 112.96803,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            37.08,
+            29.31
+          ]
+        },
+        "sim_s": 13.356,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 611,
+      "pushes": [
+        [
+          0.344,
+          "J"
+        ],
+        [
+          2.716,
+          "J"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 611,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.74265,
+          "yaw_deg": 0.1911,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            25.42,
+            28.02
+          ]
+        },
+        "sim_s": 16.528,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 611,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.79603,
+          "yaw_deg": 0.34194,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 14.692,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 611,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 207.81159,
+          "yaw_deg": 73.05031,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            25.42,
+            28.84
+          ]
+        },
+        "sim_s": 14.692,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 612,
+      "pushes": [
+        [
+          0.316,
+          "J"
+        ],
+        [
+          5.884,
+          "E"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 612,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.75374,
+          "yaw_deg": 0.20369,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            31.48,
+            39.54
+          ]
+        },
+        "sim_s": 15.256,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 612,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.81187,
+          "yaw_deg": 0.36484,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 13.36,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 612,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 190.67562,
+          "yaw_deg": 133.1722,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            31.48,
+            39.46
+          ]
+        },
+        "sim_s": 13.36,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 613,
+      "pushes": [
+        [
+          0.388,
+          "J"
+        ],
+        [
+          9.068,
+          "P"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 613,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.58598,
+          "yaw_deg": 0.36751,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            33.57,
+            36.49
+          ]
+        },
+        "sim_s": 15.308,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 613,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.68507,
+          "yaw_deg": 0.28576,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 13.368,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 613,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 128.89939,
+          "yaw_deg": 162.73106,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            33.57,
+            36.49
+          ]
+        },
+        "sim_s": 13.368,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 614,
+      "pushes": [
+        [
+          0.444,
+          "J"
+        ],
+        [
+          3.232,
+          "J"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 614,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.45778,
+          "yaw_deg": 0.24293,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            23.59,
+            24.18
+          ]
+        },
+        "sim_s": 16.088,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 614,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.82189,
+          "yaw_deg": 0.4359,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 14.228,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 614,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 284.92034,
+          "yaw_deg": 108.41355,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            23.59,
+            24.92
+          ]
+        },
+        "sim_s": 14.228,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 615,
+      "pushes": [
+        [
+          0.364,
+          "J"
+        ],
+        [
+          2.588,
+          "J"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 615,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.90766,
+          "yaw_deg": 0.47137,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            42.84,
+            40.59
+          ]
+        },
+        "sim_s": 14.684,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 615,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.69724,
+          "yaw_deg": 0.39657,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 12.848,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 615,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 209.35573,
+          "yaw_deg": 4.49448,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            42.84,
+            40.86
+          ]
+        },
+        "sim_s": 12.848,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 616,
+      "pushes": [
+        [
+          0.372,
+          "J"
+        ],
+        [
+          6.544,
+          "E"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 616,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.51602,
+          "yaw_deg": 0.26059,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            43.55,
+            34.11
+          ]
+        },
+        "sim_s": 16.508,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 616,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.52614,
+          "yaw_deg": 0.61121,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 14.64,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 616,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 249.47522,
+          "yaw_deg": 144.49527,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            43.55,
+            34.11
+          ]
+        },
+        "sim_s": 14.64,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 617,
+      "pushes": [
+        [
+          0.408,
+          "J"
+        ],
+        [
+          5.428,
+          "E"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 617,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.66745,
+          "yaw_deg": 0.22038,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            31.68,
+            28.99
+          ]
+        },
+        "sim_s": 15.236,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 617,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.54896,
+          "yaw_deg": 0.40771,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 13.384,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 617,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 188.81741,
+          "yaw_deg": 65.35142,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            31.68,
+            28.99
+          ]
+        },
+        "sim_s": 13.384,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 618,
+      "pushes": [
+        [
+          0.404,
+          "J"
+        ],
+        [
+          2.676,
+          "J"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 618,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.85681,
+          "yaw_deg": 0.50659,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            37.57,
+            33.6
+          ]
+        },
+        "sim_s": 15.756,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 618,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.9953,
+          "yaw_deg": 0.26634,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 13.948,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 618,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 233.56612,
+          "yaw_deg": 49.94009,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            37.57,
+            33.68
+          ]
+        },
+        "sim_s": 13.948,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 619,
+      "pushes": [
+        [
+          0.432,
+          "J"
+        ],
+        [
+          9.216,
+          "P"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 619,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.66595,
+          "yaw_deg": 0.36534,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            29.58,
+            28.87
+          ]
+        },
+        "sim_s": 15.988,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 619,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.92627,
+          "yaw_deg": 0.2802,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 14.02,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 619,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 153.58913,
+          "yaw_deg": 141.98783,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            29.58,
+            28.69
+          ]
+        },
+        "sim_s": 14.02,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 620,
+      "pushes": [
+        [
+          0.472,
+          "J"
+        ],
+        [
+          3.896,
+          "J"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 620,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.94407,
+          "yaw_deg": 0.31683,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            20.78,
+            27.29
+          ]
+        },
+        "sim_s": 15.86,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 620,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.93859,
+          "yaw_deg": 0.48214,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 14.004,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 620,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 366.67983,
+          "yaw_deg": 55.40005,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            20.78,
+            26.85
+          ]
+        },
+        "sim_s": 14.004,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 621,
+      "pushes": [
+        [
+          0.4,
+          "J"
+        ],
+        [
+          7.732,
+          "E"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 621,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 1.07955,
+          "yaw_deg": 0.47612,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            34.36,
+            38.77
+          ]
+        },
+        "sim_s": 17.072,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 621,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.56666,
+          "yaw_deg": 0.60015,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 13.616,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 621,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 130.39413,
+          "yaw_deg": 173.19619,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            34.36,
+            38.76
+          ]
+        },
+        "sim_s": 13.616,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 622,
+      "pushes": [
+        [
+          0.32,
+          "J"
+        ],
+        [
+          6.032,
+          "E"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 622,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.71079,
+          "yaw_deg": 0.60664,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            38.21,
+            34.77
+          ]
+        },
+        "sim_s": 15.628,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 622,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.45687,
+          "yaw_deg": 0.38439,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 13.616,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 622,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 133.7407,
+          "yaw_deg": 168.41192,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            38.21,
+            35.17
+          ]
+        },
+        "sim_s": 13.616,
+        "moves": 33
+      }
+    },
+    {
+      "seed": 623,
+      "pushes": [
+        [
+          0.444,
+          "J"
+        ],
+        [
+          9.632,
+          "P"
+        ]
+      ],
+      "feedback": {
+        "task": "disturb",
+        "seed": 623,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.83342,
+          "yaw_deg": 0.41412,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            28.07,
+            20.89
+          ]
+        },
+        "sim_s": 16.988,
+        "moves": 42
+      },
+      "clean": {
+        "task": "jepa",
+        "seed": 623,
+        "ok": true,
+        "fail": [],
+        "metrics": {
+          "xy_mm": 0.70063,
+          "yaw_deg": 0.26045,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096
+        },
+        "sim_s": 15.076,
+        "moves": 33
+      },
+      "replay": {
+        "task": "disturb",
+        "seed": 623,
+        "ok": false,
+        "fail": [
+          "xy_mm",
+          "yaw_deg",
+          "missing lift"
+        ],
+        "metrics": {
+          "xy_mm": 256.16512,
+          "yaw_deg": 49.23967,
+          "tilt_deg": 0.001,
+          "z_error_mm": 0.00096,
+          "pushes_mm": [
+            28.07,
+            20.9
+          ]
+        },
+        "sim_s": 15.076,
+        "moves": 33
+      }
+    }
+  ]
+}
